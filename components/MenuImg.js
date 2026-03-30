@@ -3,7 +3,7 @@ function  MenuImg() {
 
       <>
           <div>
-            <img id="menuImg" src="./images/menu.jpeg" alt=""/>
+            <img id="menuImg" src="./images/menu.jpg" alt=""/>
           </div>
         
       
